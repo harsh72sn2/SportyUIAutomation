@@ -4,9 +4,7 @@ This repository contains the first assignment from `IN_Home_Test-AQA.pdf`: a Sel
 
 ## Local Test Run
 
-Add the local execution GIF here before submission:
-
-![Twitch mobile web test running locally](docs/twitch-mobile-test-run.gif)
+![Twitch mobile web test running locally](UIAutomation.gif)
 
 ## Test Scenario
 
