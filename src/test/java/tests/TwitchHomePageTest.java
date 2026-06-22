@@ -28,6 +28,7 @@ public class TwitchHomePageTest extends BaseSetup {
         homePage.enterSearchValueInSearchField("StarCraft II");
         homePage.clickStarCraftSearchResult();
         homePage.scrollDownTimes(2);
+        homePage.scrollUp();
         homePage.clickStreamChannel(1);
         if(!homePage.skipAd())
         {

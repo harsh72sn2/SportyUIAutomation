@@ -330,7 +330,7 @@ private static Logger log= LogManager.getLogger(ActionDriver.class);
         JavascriptExecutor js = (JavascriptExecutor) driver;
 
         for (int i = 0; i < times; i++) {
-            js.executeScript("window.scrollBy(0, window.innerHeight * 0.8);");
+            js.executeScript("window.scrollBy(0, window.innerHeight);");
         }
     }
 //    public void startRecording(String testname)
